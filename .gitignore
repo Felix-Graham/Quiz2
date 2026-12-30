@@ -6,4 +6,4 @@ flake.lock
 .myInstall.sh
 ./myInstall.sh
 target/
-
+vocab/list.py
